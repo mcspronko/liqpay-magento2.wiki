@@ -27,5 +27,8 @@ The checkout represents Checkout related functionality. The extension is respons
 ### The test directory
 The test allows setting Test information such as Sandbox Credentials for LiqPay payment integration. This is useful when the sandbox credentials should be passed between different environments between devs and QA teams.
 
+### The admin directory
+The Pronko_LiqPayAdmin extension provides classes, configuration files, etc. for changes related to the Magento Admin.
+
 ### The gateway directory
 The gateway provides a set of classes that are used as a Payment Gateway API.
