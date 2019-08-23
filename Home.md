@@ -32,3 +32,9 @@ The Pronko_LiqPayAdmin extension provides classes, configuration files, etc. for
 
 ### The gateway directory
 The gateway provides a set of classes that are used as a Payment Gateway API.
+
+## Types of LiqPay integration
+
+1. Server-server - requires PCI DSS certificate, we are blocked here.
+2. Widget - client to server integration
+3. Checkout - redirect to a LiqPay server
