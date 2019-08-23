@@ -1,5 +1,9 @@
 Welcome to the LiqPay extension for Magento 2 wiki!
 
+Check out the video to better understand the project goals.
+
+[![LiqPay integration with Magento 2 open source project](https://i.ytimg.com/vi/FMYfb7xzvN4/maxresdefault.jpg)](https://www.youtube.com/watch?v=FMYfb7xzvN4)
+
 ## Repository structure
 The `liqpay-magento2` repository contains directories such as checkout, test. These directories are actually Magento 2 extensions. Each directory represents a Magento 2 extension. 
 
