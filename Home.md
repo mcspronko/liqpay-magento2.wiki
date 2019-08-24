@@ -35,6 +35,6 @@ The gateway provides a set of classes that are used as a Payment Gateway API.
 
 ## Types of LiqPay integration
 
-1. Server-server - requires PCI DSS certificate, we are blocked here.
+1. Server-server - requires PCI DSS certificate, but within the sandbox mode it is possible to test without the certificate.
 2. Widget - client to server integration
 3. Checkout - redirect to a LiqPay server
